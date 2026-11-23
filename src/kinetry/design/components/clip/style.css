@@ -9,9 +9,9 @@
 .hoisted.c-clip .vlayer.fit-contain video { object-fit: contain; }
 .hoisted.c-clip.l-framed .vlayer { border-radius: calc(36px * var(--k));
   box-shadow: 0 calc(18px * var(--k)) calc(50px * var(--k)) color-mix(in srgb, var(--ink) 18%, transparent); }
-.hoisted.c-clip.l-full .vlayer::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 45%, rgba(0, 0, 0, 0.75)); }
+.hoisted.c-clip.l-full .vlayer::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 30%, rgba(0, 0, 0, 0.38) 50%, rgba(0, 0, 0, 0.8)); }
 .hoisted.c-clip .over { position: absolute; left: var(--px); right: var(--px); bottom: var(--pb); display: flex; flex-direction: column; gap: var(--g2); }
-.hoisted.c-clip .over .r-h2, .hoisted.c-clip .over .r-lead { color: #ffffff; }
+.hoisted.c-clip .over .r-h2, .hoisted.c-clip .over .r-lead { color: #ffffff; text-shadow: 0 calc(2px * var(--k)) calc(18px * var(--k)) rgba(0, 0, 0, 0.45); }
 .hoisted.c-clip .over .eyebrow { align-self: flex-start; }
 /* the chrome (labels, scene counter) stays readable: the top of a full-frame clip fades into the page ground */
 .hoisted.c-clip.l-full .vlayer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: calc(var(--pt) + var(--g3)); z-index: 1;

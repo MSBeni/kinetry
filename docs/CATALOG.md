@@ -2,7 +2,7 @@
 
 Generated from the manifests in `src/kinetry/design/` by `kinetry catalog --markdown`. Don't edit by hand; CI checks it's current.
 
-**31 scene types · 63 layouts · 7 styles · 7 motion packs · 9 transitions · 3 formats** → 1190 distinct scene renderings before brand colors, fonts and content.
+**31 scene types · 64 layouts · 7 styles · 7 motion packs · 9 transitions · 3 formats** → 1211 distinct scene renderings before brand colors, fonts and content.
 
 ## Styles
 
@@ -345,7 +345,7 @@ One or two animated characters in a simple set: they blink, breathe, gesture, ch
 
 *Needs the `characters` motion layer; the planner offers it only when that's on.*
 
-**Use when:** acting out a relatable moment (a person staring at a message, two people disagreeing); a short exchange where seeing the people helps; showing how someone feels: worried, annoyed, relieved; rehearsing a hard moment: the same scene played twice, the old way and a better way.
+**Use when:** acting out a relatable moment (a person staring at a message, two people disagreeing); a short exchange where seeing the people helps; showing how someone feels: worried, annoyed, relieved; rehearsing a hard moment: the same scene played twice, the old way and a better way; a presenter or expert speaking straight to camera (presenter layout, beats voiced by 'a').
 **Avoid when:** lists, steps or numbers (use their scene types); more than two people; long speeches: keep each line short.
 
 | Field | Shape | Notes |
@@ -364,6 +364,7 @@ One or two animated characters in a simple set: they blink, breathe, gesture, ch
 |---|---|---|
 | `stage` | 9:16, 1:1, 16:9 | The set in a large rounded frame, characters standing in it, bubbles above their heads |
 | `close` | 9:16, 1:1, 16:9 | Tighter on the characters, bigger faces; best for one character |
+| `presenter` | 9:16, 1:1, 16:9 | Talking head: one character fills the screen like a presenter speaking to camera, the set full-bleed behind, eyebrow and headline over the top. Best for one speaker whose voice is the narration (beats with voice 'a') |
 
 <details><summary>Example data</summary>
 

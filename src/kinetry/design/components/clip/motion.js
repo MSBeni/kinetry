@@ -21,7 +21,7 @@ TF.comp("clip", (c) => {
       T.fromTo(el, { color: "#ffffff" }, { color: was, duration: 0.3, immediateRender: false }, c.end - 0.3);
     });
   }
-  const head = TF.exists(layer + " .hl") ? layer + " .hl" : c.$(".hl");
+  const head = TF.exists(layer + " .chl") ? layer + " .chl" : c.$(".chl");
   const cap = TF.exists(layer + " .ccap") ? layer + " .ccap" : c.$(".ccap");
   const eb = layer + " .eyebrow";
   if (TF.exists(eb)) M.text(eb, c.start + 0.2);
