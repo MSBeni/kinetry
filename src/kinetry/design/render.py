@@ -664,9 +664,14 @@ def write_project(ri: RenderInput, out_dir: Path, gsap_js: Path) -> Path:
                     }
                 )
     if rd.captions:
+        # a caption over an inverse scene (the brand color as the ground) can't use the brand-color box
+        inv_spans = [(x["start"], x["end"]) for x in spec_scenes if x.get("inv")]
         for cue in caption_cues(tl, rd.fmt):
+            mid = (cue["start"] + cue["end"]) / 2
+            on_inv = any(a <= mid < b for a, b in inv_spans)
             caps.append({"id": cue["id"], "a": cue["start"], "b": cue["end"]})
-            caps_html.append(f'<div class="cap" id="{cue["id"]}">{escape(cue["text"])}</div>')
+            cls = "cap on-inv" if on_inv else "cap"
+            caps_html.append(f'<div class="{cls}" id="{cue["id"]}">{escape(cue["text"])}</div>')
 
     total = tl.duration
     spec = {

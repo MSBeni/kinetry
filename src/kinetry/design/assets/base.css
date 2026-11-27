@@ -69,6 +69,7 @@ svg.draw path, svg.draw circle, svg.draw ellipse, svg.draw line, svg.draw polyli
   background: color-mix(in srgb, var(--ink) 92%, transparent); color: var(--bg); }
 .caps-plain .cap { background: none; color: var(--ink); text-shadow: 0 2px 16px var(--bg), 0 0 4px var(--bg); }
 .caps-box .cap { border-radius: 0; background: var(--fill); color: var(--on-fill); }
+.caps-box .cap.on-inv { background: var(--ink); color: var(--bg); }
 
 /* transitions overlays */
 .trs { position: absolute; inset: 0; pointer-events: none; }
