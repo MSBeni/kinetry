@@ -75,7 +75,8 @@ try {
         field: el.dataset.field,
         lines: tops.length,
         maxLines: Number(el.dataset.maxLines || 99),
-        widow: tops.length > 1 && lastLineWords === 1,
+        // a two-word term set one word per line (e.g. a long display term) is not a widow: nothing can fix it
+        widow: tops.length > 1 && lastLineWords === 1 && ws.length > 2,
         overflowX: Math.max(0, Math.round(rawX - slack)),
         fontSize: fs,
         text: el.textContent.trim().slice(0, 120),

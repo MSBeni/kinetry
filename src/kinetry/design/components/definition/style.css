@@ -7,3 +7,6 @@
 .c-definition.l-card .def { max-width: none; padding: var(--g4); }
 .c-definition.l-card .rule { display: none; }
 .c-definition.l-card .trm { margin-bottom: var(--g3); }
+/* one long word (e.g. "intermittent") can't wrap: step the term down so it fits the width */
+.c-definition .trm.w-l h2 { font-size: calc(var(--fs-display) * var(--fit, 1) * 0.82); }
+.c-definition .trm.w-xl h2 { font-size: calc(var(--fs-display) * var(--fit, 1) * 0.68); }
